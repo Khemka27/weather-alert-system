@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Alert System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <h1>🌦 Weather Alert System</h1>
+        <p class="subtitle">Real-time weather alerts for all seasons</p>
+
+        <!-- Register Card -->
+        <div class="card">
+            <h2>👤 Register User</h2>
+            <input type="text" id="name" placeholder="Enter your name">
+            <input type="text" id="city" placeholder="Enter your city">
+            <button onclick="registerUser()">Register</button>
+            <p id="registerResult" class="result"></p>
+        </div>
+
+        <!-- Weather Card -->
+        <div class="card">
+            <h2>🌡 Check Weather</h2>
+            <input type="text" id="weatherCity" placeholder="Enter city name">
+            <button onclick="getWeather()">Get Weather</button>
+            <pre id="weatherResult" class="output"></pre>
+        </div>
+
+        <!-- Alerts Card -->
+        <div class="card">
+            <h2>🚨 View Alerts</h2>
+            <input type="number" id="userId" placeholder="Enter User ID">
+            <button onclick="getAlerts()">Get Alerts</button>
+            <pre id="alertResult" class="output"></pre>
+        </div>
+
+        <footer>
+            <p>Weather Alert System | Backend-Oriented Project</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
